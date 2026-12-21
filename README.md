@@ -1,0 +1,55 @@
+# 🎮 Cobalt Bolometer – 2D Game
+
+## 📌 Project Overview
+Cobalt Bolometer is a 2D game developed as an interactive gaming project. The game focuses on player interaction, game mechanics, movement, and an engaging gameplay experience. It is designed to provide an enjoyable gaming environment while demonstrating fundamental game development concepts.
+
+## 🎯 Objectives
+- Develop an interactive 2D gaming environment.
+- Implement player controls and movement mechanics.
+- Design engaging gameplay features.
+- Improve programming and game development skills.
+- Build a structured and maintainable game project.
+
+## 🕹️ Game Features
+- 2D game environment.
+- Interactive gameplay.
+- Player movement and controls.
+- Game logic and mechanics.
+- User-friendly gaming experience.
+- Structured game development architecture.
+
+## 🛠️ Technologies Used
+- Programming Language: [Add your language]
+- Game Engine: [Add your game engine]
+- Development Tools: [Add your tools]
+- Version Control: Git & GitHub
+
+## 📂 Project Structure
+```text
+Cobalt-Bolometer/
+│
+├── Assets/
+│   ├── Images/
+│   ├── Sprites/
+│   ├── Audio/
+│   └── Animations/
+│
+├── Scripts/
+│   ├── Player/
+│   ├── GameManager/
+│   └── GameLogic/
+│
+├── Scenes/
+├── Prefabs/
+├── README.md
+└── .gitignore
+```
+
+## 🎮 How to Play
+1. Download or clone the repository.
+2. Open the project using the required game development environment.
+3. Run the main game scene.
+4. Use the available controls to interact with the game.
+5. Complete the gameplay objectives.
+
+## 🚀 Future Enhancements
