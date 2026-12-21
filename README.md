@@ -82,3 +82,6 @@ git push
 git add .
 git commit -m "Implement collision detection mechanics"
 git push
+git add .
+git commit -m "Add interactive game objects and elements"
+git push
