@@ -101,3 +101,7 @@ git push
 git add .
 git commit -m "Add game state management functionality"
 git push
+
+git add .
+git commit -m "Implement score tracking mechanism"
+git push
