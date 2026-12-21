@@ -51,5 +51,8 @@ Cobalt-Bolometer/
 3. Run the main game scene.
 4. Use the available controls to interact with the game.
 5. Complete the gameplay objectives.
+git add .
+git commit -m "Add basic game project structure and configuration"
+git push
 
 ## 🚀 Future Enhancements
