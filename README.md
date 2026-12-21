@@ -121,3 +121,7 @@ git push
 git add .
 git commit -m "Update README with project overview and game features"
 git push
+
+git add .
+git commit -m "Update project documentation and future enhancements"
+git push
