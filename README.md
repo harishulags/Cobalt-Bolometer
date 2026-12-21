@@ -55,4 +55,6 @@ git add .
 git commit -m "Add basic game project structure and configuration"
 git push
 
-## 🚀 Future Enhancements
+git add .
+git commit -m "Initial commit - Create Cobalt Bolometer 2D game project"
+git push
