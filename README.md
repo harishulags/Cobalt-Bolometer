@@ -131,3 +131,7 @@ git commit -m "Add developer information -
 Dharshini T, 
 M.Sc Data Science"
 git push
+
+git add .
+git commit -m "Final update - Thank you for exploring Cobalt Bolometer"
+git push
