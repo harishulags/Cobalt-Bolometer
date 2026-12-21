@@ -89,3 +89,7 @@ git push
 git add .
 git commit -m "Implement main gameplay logic and interactions"
 git push
+
+git add .
+git commit -m "Add player interaction and game control features"
+git push
