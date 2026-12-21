@@ -117,3 +117,7 @@ git push
 git add .
 git commit -m "Optimize game performance and code structure"
 git push
+
+git add .
+git commit -m "Update README with project overview and game features"
+git push
