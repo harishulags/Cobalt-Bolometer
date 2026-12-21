@@ -97,3 +97,7 @@ git push
 git add .
 git commit -m "Improve game object positioning and alignment"
 git push
+
+git add .
+git commit -m "Add game state management functionality"
+git push
