@@ -66,3 +66,7 @@ git push
 git add .
 git commit -m "Implement core game initialization logic"
 git push
+
+git add .
+git commit -m "Add player character and sprite assets"
+git push
