@@ -70,3 +70,7 @@ git push
 git add .
 git commit -m "Add player character and sprite assets"
 git push
+
+git add .
+git commit -m "Implement player movement controls"
+git push
