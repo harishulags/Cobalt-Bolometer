@@ -125,3 +125,9 @@ git push
 git add .
 git commit -m "Update project documentation and future enhancements"
 git push
+
+git add .
+git commit -m "Add developer information - 
+Dharshini T, 
+M.Sc Data Science"
+git push
